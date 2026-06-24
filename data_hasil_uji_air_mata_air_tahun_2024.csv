@@ -1,0 +1,97 @@
+FID,ogc_fid,no,lokasi,jam,cuaca,tanggal_sa,y,x,titik_goog,suhu___c_,tds__mg_l_,kekeruhan,warna__ska,bau,ph,f_sebagai_,nitrit__se,kromium_va,besi__mg_l,mangan__te,e_coli__cf,total_coli,objectid,fcode,namobj,srs_id,metadata,remark,geometry
+data_hasil_uji_air_mata_air_tahun_2024.1,1,1,"Mata Air Sendangadi / Jongke
+Jalan Sendangsari, Gilingan, Sendangadi, Kapanewon Mlati, Kabupaten Sleman, Daerah Istimewa Yogyakarta 55285",9.15,Cerah Berawan - Jernih,"Senin, 4 November 2024",-7.726719,110.368983,https://maps.app.goo.gl/AvVGZApZ5Kp8Bbvd9,24.5,109.3,0.28,0,Tidak Berbau,6.95,1.532,0.101,"<0,01",0.0090,0.0394,2,>200,0,,,SRGI2013,,,POINT (430415.5534888152 9145862.069773324)
+data_hasil_uji_air_mata_air_tahun_2024.2,2,2,"Mata Air Mudal (Mudal Springs)
+Mudal, Karang Moko, Sariharjo, Kapanewon Ngaglik, Kabupaten Sleman, Daerah Istimewa Yogyakarta 55581",9.45,Cerah Berawan - Jernih,"Senin, 4 November 2024",-7.727739,110.381518,https://maps.app.goo.gl/586iPuCGsBx6zTyB9,24.5,"410,4",0.30,0,Tidak Berbau,8.20,4.370,0.072,"<0,01",0.0140,0.3582,5,28,0,,,SRGI2013,,,POINT (431798.0479835454 9145751.328881867)
+data_hasil_uji_air_mata_air_tahun_2024.3,3,3,"Mata Air Umbul Permai / Temanten
+Lojajar, Sinduharjo, Kapanewon Ngaglik, Kabupaten Sleman, Daerah Istimewa Yogyakarta 55581",10.15,Cerah Berawan - Jernih,"Senin, 4 November 2024",-7.727014,110.384216,https://maps.app.goo.gl/kCCvQgAymSVcNENG8,24.5,365.4,0.18,0,Tidak Berbau,8.15,4.945,0.024,"<0,01",0.0093,0.3515,0,9,0,,,SRGI2013,,,POINT (432095.4602206085 9145831.913144065)
+data_hasil_uji_air_mata_air_tahun_2024.4,4,4,"Mata Air Nangsri
+Nangsri, Girikerto, Kapanewon Turi, Kabupaten Sleman, Daerah Istimewa Yogyakarta 55551",9.3,Cerah Berawan - Jernih,"Selasa, 5 November 2024",-7.628976,110.395681,https://maps.app.goo.gl/D4f2X6HGB9D5zBD49,24,73.2,0.19,1,Tidak Berbau,6.95,4.243,0.140,"<0,01",0.0005,0.0099,35,>200,0,,,SRGI2013,,,POINT (433344.5153647358 9156672.395793768)
+data_hasil_uji_air_mata_air_tahun_2024.5,5,5,"Mata Air Bangunmulyo
+Bangunmulyo, Girikerto, Kapanewon Turi, Kabupaten Sleman, Daerah Istimewa Yogyakarta 55551",10.15,NULLCerah Berawan - Jernih,"Selasa, 5 November 2024",-7.623338,110.395803,https://maps.app.goo.gl/3sd1zJk3CLDGwUwd9,24,77,0.20,0,Tidak Berbau,7.07,"10,288",0.143,"<0,01",<0.0001,0.0025,1,62,0,,,SRGI2013,,,POINT (433357.09994288033 9157295.726919273)
+data_hasil_uji_air_mata_air_tahun_2024.6,6,6,"Mata Air Sempor
+Jalan Sempor, Beteng, Tridadi, Kapanewon Sleman, Kabupaten Sleman, Daerah Istimewa Yogyakarta 55511",11.45,Cerah Berawan - Jernih,"Selasa, 5 November 2024",-7.704926,110.352504,https://maps.app.goo.gl/qHwhGixFZMyGDThA6,24,122.8,"0,09",0,Tidak Berbau,6.97,3.498,0.130,"<0,01",0.0033,<0.0001,4,64,0,,,SRGI2013,,,POINT (428594.62674394576 9148268.710316295)
+data_hasil_uji_air_mata_air_tahun_2024.7,7,7,"Mata Air Karang Bajang / Nyamplungan
+Nyamplungan, Karang Bajang, Tlogoadi, Kapanewon Mlati, Kabupaten Sleman, Daerah Istimewa Yogyakarta 55286",11,Cerah Berawan - Jernih,"Rabu, 6 November 2024",-7.740291,110.338994,https://maps.app.goo.gl/hXrDZC1Mo3BH9gip6,24.2,130,"0,09",3,Tidak Berbau,6.72,9.308,0.004,"<0,01",0.0155,0.0080,6,41,0,,,SRGI2013,,,POINT (427110.7521992066 9144356.57276797)
+data_hasil_uji_air_mata_air_tahun_2024.8,8,8,"Mata Air Pengantin
+Nambongan, Tlogoadi, Kapanewon Mlati, Kabupaten Sleman, Daerah Istimewa Yogyakarta 55286",9.45,Cerah Berawan - Jernih,"Rabu, 6 November 2024",-7.747102,110.336803,https://maps.app.goo.gl/Anf3czTqiDeFNvJv8,24.2,134.5,0.12,0,Tidak Berbau,6.81,9.181,0.010,"<0,01",0.0092,0.0494,2,25,0,,,SRGI2013,,,POINT (426870.31426002074 9143603.190361079)
+data_hasil_uji_air_mata_air_tahun_2024.9,9,9,"Mata Air Klutuk Senden / Sumber Lestari
+Senden, Surikan, Sumberadi, Kapanewon Mlati, Kabupaten Sleman, Daerah Istimewa Yogyakarta 55288",10.15,Cerah Berawan - Jernih,"Rabu, 6 November 2024",-7.715494,110.333711,https://maps.app.goo.gl/2mD7rR9gRbwYdCLn9,24.3,132.8,"0,24",0,Tidak Berbau,6.98,2.711,0.009,"<0,01",0.0159,"<0,0001",42,>200,0,,,SRGI2013,,,POINT (426523.88234230306 9147097.15503644)
+data_hasil_uji_air_mata_air_tahun_2024.10,10,10,"Mata Air Tirtomoyo
+Ngepas Kidul, Donoharjo, Kapanewon Ngaglik, Kabupaten Sleman, Daerah Istimewa Yogyakarta 55581",10.45,Cerah Berawan - Jernih,"Kamis, 
+7 November 2024",-7.679124,110.379401,https://maps.app.goo.gl/1VVfPfroCrJ68P26A,24.3,98.5,"0,24",0,Tidak Berbau,6.64,1.313,0.021,"<0,01",<0.0001,<0.0001,60,>200,0,,,SRGI2013,,,POINT (431556.7870003801 9151125.683285547)
+data_hasil_uji_air_mata_air_tahun_2024.11,11,11,"Mata Air Perwitosari
+Gondangan, Sardonoharjo, Kapanewon Ngaglik, Kabupaten Sleman, Daerah Istimewa Yogyakarta 55581",9.45,Cerah Berawan - Jernih,"Kamis, 
+7 November 2024",-7.723109,110.400365,https://maps.app.goo.gl/KajVq6NdXyghowz76,24.3,232.7,"0,57",0,Tidak Berbau,8.23,<0.001,0.008,"<0,01",<0.0001,0.0170,0,7,0,,,SRGI2013,,,POINT (433875.7204795507 9146266.174004413)
+data_hasil_uji_air_mata_air_tahun_2024.12,12,12,"Mata Air Krapyak
+Krandon, Wedomartani, Kapanewon Ngemplak, Kabupaten Sleman, Daerah Istimewa Yogyakarta 55584",10,Cerah Berawan - Jernih,"Kamis, 
+7 November 2024",-7.72793,110.416796,https://maps.app.goo.gl/CFQ29aUy5joKjKyu7,24.5,135.4,"0,28",0,Tidak Berbau,6.79,<0.001,0.016,"<0,01",<0.0001,0.0260,9,43,0,,,SRGI2013,,,POINT (435688.4270258514 9145735.698745606)
+data_hasil_uji_air_mata_air_tahun_2024.13,13,13,"Mata Air Tuk Sibedug (Paguyuban Tirta Palasara)
+Mranggen, Margodadi, Kapanewon Seyegan, Kabupaten Sleman, Daerah Istimewa Yogyakarta 55561",11,Berawan - Jernih,"Senin,
+11 November 2024",-7.734577,110.300751,https://maps.app.goo.gl/G7Gn7i4XC71jTuzy7,24,136.9,2.02,0,Tidak Berbau,7.17,12.392,0.013,"<0,01",<0.0001,0.0355,58,>200,0,,,SRGI2013,,,POINT (422892.4542382461 9144981.559401765)
+data_hasil_uji_air_mata_air_tahun_2024.14,14,14,"Mata Air Druju / Margokaton
+Bokong, Margokaton, Kapanewon Seyegan, Kabupaten Sleman, Daerah Istimewa Yogyakarta 55561",11.3,Berawan - Jernih,"Senin,
+11 November 2024",-7.724263,110.298461,https://maps.app.goo.gl/3CeALbK29C4w7tVE6,24,142.2,0.61,0,Tidak Berbau,6.57,1.929,0.005,"<0,01",<0.0001,0.0280,76,>200,0,,,SRGI2013,,,POINT (422638.0413513834 9146121.44085211)
+data_hasil_uji_air_mata_air_tahun_2024.15,15,15,"Mata Air Pete / Druju Margodadi
+Pete, Margodadi, Kapanewon Seyegan, Kabupaten Sleman, Daerah Istimewa Yogyakarta 55561",10.3,Berawan - Jernih,"Senin,
+11 November 2024",-7.726863,110.299612,https://maps.app.goo.gl/akRYkUbN8zVBHsPs5,24,146.9,0.25,0,Tidak Berbau,6.73,"1,803",0.003,"<0,01",<0.0001,0.0373,60,>200,0,,,SRGI2013,,,POINT (422765.4459802698 9145834.198466767)
+data_hasil_uji_air_mata_air_tahun_2024.16,16,16,"Mata Air Joholanang (Sendang Lanang)
+Joholanang, Sindumartani, Kapanewon Ngemplak, Kabupaten Sleman, Daerah Istimewa Yogyakarta 55584",9.45,Berawan - Jernih,"Selasa, 
+12 November 2024",-7.692469,110.48053,https://maps.app.goo.gl/hRCA42ZxEmo5Np4B8,24.2,127.1,"0,89",0,Tidak Berbau,6.98,5.273,0.034,"<0,01",<0.0001,0.0389,>200,>200,0,,,SRGI2013,,,POINT (442711.9870114719 9149665.164214652)
+data_hasil_uji_air_mata_air_tahun_2024.17,17,17,"Mata Air Joholanang (Sendang Wadhon)
+Joholanang, Sindumartani, Kapanewon Ngemplak, Kabupaten Sleman, Daerah Istimewa Yogyakarta 55584",10.45,Berawan - Jernih,"Selasa, 
+12 November 2024",-7.692246,110.480237,https://maps.app.goo.gl/hRCA42ZxEmo5Np4B8,24.2,116.7,0.19,0,Tidak Berbau,6.96,0.259,0.012,"<0,01",0.0034,0.0372,60,>200,0,,,SRGI2013,,,POINT (442679.643688562 9149689.778607132)
+data_hasil_uji_air_mata_air_tahun_2024.18,18,18,"Mata Air Mudal Cangkringan
+Gayam, Argomulyo, Kapanewon Cangkringan, Kabupaten Sleman, Daerah Istimewa Yogyakarta 55583",11.3,Berawan - Jernih,"Selasa, 
+12 November 2024",-7.655469,110.470426,https://maps.app.goo.gl/Gnt5SJU3GrhzyEXU7,24.2,201.1,0.31,0,Tidak Berbau,"6,52",3.147,0.004,"<0,01",<0.0001,0.0470,0,76,0,,,SRGI2013,,,POINT (441592.62177767506 9153754.312420115)
+data_hasil_uji_air_mata_air_tahun_2024.19,19,19,"Mata Air Kesanga (9)
+Duwet, Wukirsari, Kapanewon Cangkringan, Kabupaten Sleman, Daerah Istimewa Yogyakarta 55583",10.45,Berawan - Jernih,"Selasa, 
+12 November 2024",-7.64837,110.454929,https://maps.app.goo.gl/ziFEurRxFUSRcRzD6,24.2,115.2,0.15,0,Tidak Berbau,"6,55",4.904,0.004,"<0,01",<0.0001,0.0381,1,26,0,,,SRGI2013,,,POINT (439882.3947258467 9154537.004004678)
+data_hasil_uji_air_mata_air_tahun_2024.20,20,20,"Mata Air Celeng
+Bulak Salak, Wukirsari, Kapanewon Cangkringan, Kabupaten Sleman, Daerah Istimewa Yogyakarta 55583",9.45,Berawan - Jernih,"Selasa, 
+12 November 2024",-7.645875,110.447894,https://maps.app.goo.gl/vFErfDGjgidmTJM77,24.2,133.8,1.33,15,Tidak Berbau,"6,95",7.202,0.007,"<0,01",0.8338,0.5032,45,>200,0,,,SRGI2013,,,POINT (439106.10543383635 9154811.849125756)
+data_hasil_uji_air_mata_air_tahun_2024.21,21,21,"Mata Air Gambiran
+Gambiran, Pakembinangun, Kapanewon Pakem, Kabupaten Sleman, Daerah Istimewa Yogyakarta 55582",0,Berawan - Jernih,"Selasa, 
+12 November 2024",-7.66277,110.42536,https://maps.app.goo.gl/uHBAgeX845wk2mG37,24.2,126.4,0.48,0,Tidak Berbau,6.84,7.628,0.004,"<0,01",0.2183,0.1053,2,45,0,,,SRGI2013,,,POINT (436623.15981612925 9152940.768386299)
+data_hasil_uji_air_mata_air_tahun_2024.22,22,22,"Mata Air Gadung / Sidomulyo
+Gadung, Bangun Kerto, Kapanewon Turi, Kabupaten Sleman, Daerah Istimewa Yogyakarta 55551",0,Berawan - Jernih,"Senin,
+18 November 2024",-7.634597,110.357005,https://maps.app.goo.gl/Eme9nth7FxvU29zU6,23.5,105.3,0.34,2,Tidak Berbau,7.10,"<0,001",0.080,"<0,01","<0,0001","<0,0001",11,110,0,,,SRGI2013,,,POINT (429079.36775109085 9156044.793409744)
+data_hasil_uji_air_mata_air_tahun_2024.23,23,23,"Mata Air Kletak (Tlogo Nirmolo / Gua Jepang)
+Kaliurang Barat, Kaliurang, Hargobinangun, Kapanewon Pakem, Kabupaten Sleman, Daerah Istimewa Yogyakarta 55582",0,Berawan - Jernih,"Senin,
+18 November 2024",-7.590788,110.426883,https://maps.app.goo.gl/W1U3K5PZHmM31saMA,23.5,50.7,0.20,0,Tidak Berbau,7.21,0.130,"<0,001","<0,01","<0,0001","<0,0001",30,138,0,,,SRGI2013,,,POINT (436780.5713077593 9160898.96068086)
+data_hasil_uji_air_mata_air_tahun_2024.24,24,24,"Mata Air Tlogo Putri
+Tlogo Putri, Kaliurang, Hargobinangun, Kapanewon Pakem, Kabupaten Sleman, Daerah Istimewa Yogyakarta 55582",0,Berawan - Jernih,"Senin,
+18 November 2024",-7.592878,110.432157,https://maps.app.goo.gl/fp8M4qyZ4qt1VvAs9,23.5,87.6,0.66,2,Tidak Berbau,8.15,"<0,001","<0,001","<0,01","<0,0001","<0,0001",>200,>200,0,,,SRGI2013,,,POINT (437362.657197916 9160668.66658545)
+data_hasil_uji_air_mata_air_tahun_2024.25,25,25,"Mata Air Barat Tlogo Muncar
+Tlogo Putri, Kaliurang, Hargobinangun, Kapanewon Pakem, Kabupaten Sleman, Daerah Istimewa Yogyakarta 55582",0,Berawan - Jernih,"Senin,
+18 November 2024",-7.592636,110.432769,https://maps.app.goo.gl/fp8M4qyZ4qt1VvAs9,23.5,68,0.73,3,Tidak Berbau,8.21,"<0,0001",0.001,"<0,01","<0,0001","<0,0001",>200,>200,0,,,SRGI2013,,,POINT (437430.1325346588 9160695.509182967)
+data_hasil_uji_air_mata_air_tahun_2024.26,26,26,"Mata Air Sombomerti
+Sombomerten, Demangan, Maguwoharjo, Kapanewon Depok, Kabupaten Sleman, Daerah Istimewa Yogyakarta 55281",0,Cerah Berawan - Jernih,"Senin, 
+25 November 2024",-7.771945,110.420932,https://maps.app.goo.gl/3V3y9udWpPovFC8p6,22.5,145.8,0.16,0,Tidak Berbau,6.89,6.246,0.005,"<0,01","<0,0001","<0,0001",31,>200,0,,,SRGI2013,,,POINT (436151.16284700384 9140870.21127845)
+data_hasil_uji_air_mata_air_tahun_2024.27,27,27,"Mata Air Sidomulyo Kalasan
+Sidomulyo, Brintikan, Tirtomartani, Kapanewon Kalasan, Kabupaten Sleman, Daerah Istimewa Yogyakarta 55571",0,Cerah Berawan - Jernih,"Senin, 
+25 November 2024",-7.769985,110.476707,https://maps.app.goo.gl/HEiptPaP9tZWVXfZ8,22.5,153.5,0.42,1,Tidak Berbau,6.92,10.242,0.018,"<0,01","<0,0001","<0,0001",2,>200,0,,,SRGI2013,,,POINT (442300.8984458728 9141094.899536787)
+data_hasil_uji_air_mata_air_tahun_2024.28,28,28,"Mata Air Ayu 
+Bendan, Tirtomartani, Kapanewon Kalasan, Kabupaten Sleman, Daerah Istimewa Yogyakarta 55571",0,Cerah Berawan - Jernih,"Senin, 
+25 November 2024",-7.759675,110.475968,https://maps.app.goo.gl/zYzFeH97hMRQ315y5,22.5,140.2,0.15,0,Tidak Berbau,7.36,8.876,0.023,"<0,01","<0,0001","<0,0001",62,>200,0,,,SRGI2013,,,POINT (442218.0044325692 9142234.618777245)
+data_hasil_uji_air_mata_air_tahun_2024.29,29,29,"Mata Air Pajangan / Saren
+Wonosari, Wedomartani, Kapanewon Ngemplak, Kabupaten Sleman, Daerah Istimewa Yogyakarta 55584",0,Berawan - Jernih,"Senin, 
+25 November 2024",-7.725585,110.432678,https://maps.app.goo.gl/UQ9tLVvzM8LLbwJg7,22.5,242.3,0.27,0,Tidak Berbau,8.30,2.263,0.011,"<0,01","<0,0001",0.1049,3,>200,0,,,SRGI2013,,,POINT (437439.4917582621 9145997.31575465)
+data_hasil_uji_air_mata_air_tahun_2024.30,30,30,"Mata Air Kledokan
+Kledokan, Umbulmartani, Kapanewon  Ngemplak, Kabupaten Sleman, Daerah Istimewa Yogyakarta 55584",0,Berawan - Jernih,"Senin, 
+25 November 2024",-7.672784,110.419836,https://maps.app.goo.gl/mmBpHqabHhVUPg3U8,22.5,131.4,0.13,0,Tidak Berbau,7.06,8.503,0.011,"<0,01","<0,0001","<0,0001",47,>200,0,,,SRGI2013,,,POINT (436015.3955323152 9151832.848766355)
+data_hasil_uji_air_mata_air_tahun_2024.31,31,31,"Mata Air Lanang
+Kedungsriti, Umbulharjo, Kapanewon Cangkringan, Kabupaten Sleman, Daerah Istimewa Yogyakarta 55583",0,Cerah Berawan - Jernih,"Selasa,
+26 November 2024",-7.602842,110.43532,https://maps.app.goo.gl/Z38GN1HYasuu3k6t6,24,125.4,0.67,0,Tidak Berbau,7.16,0.667,"<0,001","<0,01","<0,0001","<0,0001",0,15,0,,,SRGI2013,,,POINT (437713.0063224213 9159567.555526948)
+data_hasil_uji_air_mata_air_tahun_2024.32,32,32,"Mata Air Wadon
+Kedungsriti, Umbulharjo, Kapanewon Cangkringan, Kabupaten Sleman, Daerah Istimewa Yogyakarta 55583",0,Cerah Berawan - Jernih,"Selasa,
+26 November 2024",-7.601444,110.436098,https://maps.app.goo.gl/Z38GN1HYasuu3k6t6,24,151.1,1.51,0,Tidak Berbau,7.25,4.023,0.002,"<0,01","<0,0001","<0,0001",0,7,0,,,SRGI2013,,,POINT (437798.6250180831 9159722.22279415)
+data_hasil_uji_air_mata_air_tahun_2024.33,33,33,"Mata Air Bebeng
+Kalitengah Lor, Glagaharjo, Kapanewon Cangkringan, Kabupaten Sleman, Daerah Istimewa Yogyakarta 55583",0,Berawan - Jernih,"Senin, 
+2 Desember 2024",-7.575788,110.454931,https://maps.app.goo.gl/U9JZusCKXA7RC4gCA,23,291.9,0.30,6,Tidak Berbau,7.12,7.817,0.026,"<0,01","<0,0001","<0,0001",0,1,0,,,SRGI2013,,,POINT (439872.5030316748 9162561.262594396)
+data_hasil_uji_air_mata_air_tahun_2024.34,34,34,"Mata Air Grogolan, 
+GrogolanUmbulmartani, Kec. Ngemplak, Kabupaten Sleman, Daerah Istimewa Yogyakarta 55584",0,Cerah Berawan - Jernih,"Senin, 
+2 Desember 2024",-7.683807,110.436055,https://maps.app.goo.gl/Q41P7jgHikarTuHcA,23,238.8,0.16,4,Tidak Berbau,7.50,7.137,0.023,"<0,01","<0,0001","<0,0001",9,99,0,,,SRGI2013,,,POINT (437805.80156367645 9150616.584967382)
+data_hasil_uji_air_mata_air_tahun_2024.35,35,35,"Mata Air Bagus Kasantuko
+Dukuh, Sidoagung, Kapanewon Godean, Kabupaten Sleman, Daerah Istimewa Yogyakarta 55264",0,Cerah Berawan - Jernih,"Senin, 
+2 Desember 2024",-7.765309,110.299644,https://maps.app.goo.gl/TWcdKmb8cAqNZsg5A,23,275.5,0.21,3,Tidak Berbau,7.18,8.784,0.015,"<0,01","<0,0001","<0,0001",1,6,0,,,SRGI2013,,,POINT (422775.9781150131 9141583.682744443)
